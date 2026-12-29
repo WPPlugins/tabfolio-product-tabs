@@ -1,0 +1,239 @@
+# Copyright (C) 2026 TabFolio
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T07:54:12+00:00\n"
+"Project-Id-Version: TabFolio — Product Tabs & FAQ for WooCommerce 0.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tabfolio-product-tabs\n"
+"X-Domain: tabfolio-product-tabs\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: tabfolio-product-tabs.php:3
+msgid "TabFolio — Product Tabs & FAQ for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: tabfolio-product-tabs.php:4
+msgid "Custom product tabs, global tab rules, and a one-click import from older Custom Product Tabs plugins. Works with classic and block themes."
+msgstr ""
+
+#. Author of the plugin
+#: tabfolio-product-tabs.php:9
+#: includes/class-tabfolio-admin.php:228
+#: includes/class-tabfolio-admin.php:229
+msgid "TabFolio"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:71
+msgid "TabFolio: product tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:106
+msgid "Tab title, e.g. Ingredients"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:109
+msgid "Order"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:110
+msgid "Move up"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:111
+msgid "Move down"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:112
+msgid "Remove tab"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:115
+msgid "Tab content. Text, images and shortcodes are allowed."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:120
+msgid "Show on every product"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:142
+msgid "Otherwise pick the product categories it applies to."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:147
+msgid "Visible"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:164
+msgid "Tabs added here appear on this product page. Leave a title empty to drop a row. Drag order with the arrows or the order number."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:176
+msgid "+ Add tab"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:237
+#: includes/class-tabfolio-admin.php:238
+msgid "TabFolio Settings"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:246
+#: includes/class-tabfolio-admin.php:247
+msgid "TabFolio Import"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:265
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:269
+msgid "Global tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:270
+msgid "Settings"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:271
+msgid "Import"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:275
+msgid "TabFolio for WooCommerce"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:373
+msgid "Global tabs are reused across products. Apply one to every product, or pick product categories."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:383
+msgid "+ Add global tab"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:388
+msgid "Save global tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:405
+msgid "Hide default tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:407
+msgid "Description"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:408
+msgid "Additional information"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:409
+msgid "Reviews"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:413
+msgid "On uninstall"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:415
+msgid "Delete all TabFolio tabs and settings when the plugin is deleted"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:416
+msgid "Leave this off to keep your content if you reinstall later."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:420
+msgid "Message for an empty tab"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:439
+msgid "Import from Custom Product Tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:440
+msgid "Moves existing tabs into TabFolio. Your old tabs stay untouched, so you can roll back by deactivating TabFolio."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:444
+msgid "Custom Product Tabs for WooCommerce (YIKES)"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:445
+#: includes/class-tabfolio-admin.php:469
+msgid "products with tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:451
+#: includes/class-tabfolio-admin.php:475
+msgid "Import product tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:456
+msgid "YIKES reusable tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:457
+msgid "saved tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:463
+msgid "Import as global tabs"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:468
+msgid "Custom Product Tabs Lite (SkyVerge)"
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:489
+#: includes/class-tabfolio-admin.php:510
+#: includes/class-tabfolio-admin.php:540
+#: includes/class-tabfolio-admin.php:578
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:500
+msgid "Global tabs saved."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:530
+msgid "Settings saved."
+msgstr ""
+
+#. translators: 1: number of imported tabs, 2: number of skipped tabs
+#: includes/class-tabfolio-admin.php:550
+#, php-format
+msgid "Imported %1$s global tabs. Skipped %2$s."
+msgstr ""
+
+#. translators: 1: number of imported products, 2: number of imported tabs, 3: number of skipped products
+#: includes/class-tabfolio-admin.php:559
+#, php-format
+msgid "Imported %1$s products (%2$s tabs). Skipped %3$s."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:566
+msgid "Nothing was imported: unknown import source."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:623
+msgid "TabFolio: the old Custom Product Tabs plugin is still active. Deactivate it now that your tabs are imported, otherwise product pages show each tab twice."
+msgstr ""
+
+#: includes/class-tabfolio-admin.php:624
+msgid "Dismiss this notice"
+msgstr ""
+
+#: tabfolio-product-tabs.php:105
+msgid "TabFolio needs WooCommerce to be installed and active."
+msgstr ""
+
+#: tabfolio-product-tabs.php:107
+msgid "Install WooCommerce"
+msgstr ""

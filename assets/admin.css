@@ -1,0 +1,58 @@
+.tabfolio-row {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	padding: 10px 12px;
+	margin: 0 0 10px;
+}
+
+.tabfolio-row-head {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.tabfolio-handle {
+	color: #8c8f94;
+	cursor: default;
+	font-size: 18px;
+	line-height: 1;
+}
+
+.tabfolio-row .tabfolio-title {
+	flex: 1 1 auto;
+	font-weight: 600;
+}
+
+.tabfolio-row .tabfolio-priority {
+	width: 64px;
+}
+
+.tabfolio-row .tabfolio-content {
+	width: 100%;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+}
+
+.tabfolio-scope {
+	margin: 8px 0 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.tabfolio-scope .tabfolio-categories {
+	min-width: 260px;
+}
+
+.tabfolio-enabled {
+	display: inline-block;
+	margin-top: 6px;
+	color: #50575e;
+}
+
+.tabfolio-wrap .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
